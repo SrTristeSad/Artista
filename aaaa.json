@@ -1,0 +1,30 @@
+[
+  {
+    "nome": "Alfonso Memes",
+    "avatar": "https://via.placeholder.com/150",
+    "bio": "Criador de Elfa CLT.",
+    "twitter": "https://twitter.com/",
+    "loja": "https://loja.com/",
+    "obras": [
+      {
+        "titulo": "Elfa CLT",
+        "capa": "https://via.placeholder.com/200x280",
+        "url": "https://seusite.com/manga/elfa-clt"
+      }
+    ]
+  },
+  {
+    "nome": "Peach88",
+    "avatar": "https://via.placeholder.com/150",
+    "bio": "Criador de Demon King GF.",
+    "twitter": "https://twitter.com/",
+    "loja": "",
+    "obras": [
+      {
+        "titulo": "Demon King GF",
+        "capa": "https://via.placeholder.com/200x280",
+        "url": "https://seusite.com/manga/demon-king-gf"
+      }
+    ]
+  }
+]
